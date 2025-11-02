@@ -6,7 +6,7 @@ local item_tints = require("__base__.prototypes.item-tints")
  {
     type = "radar",
     name = "electromagnetic-radar",
-    icon = "__electromagnetic-radar__/graphics/icons/electromagnetic-radar.png",
+    icon = "__Foundry-Autocomplete-1__/graphics/icons/electromagnetic-radar.png",
     flags = {"placeable-player", "player-creation"},
     minable = {mining_time = 0.1, result = "radar"},
     fast_replaceable_group = "radar",
@@ -42,7 +42,7 @@ local item_tints = require("__base__.prototypes.item-tints")
       layers =
       {
         {
-          filename = "__electromagnetic-radar__/graphics/entity/electromagnetic-radar/electromagnetic-radar.png",
+          filename = "__Foundry-Autocomplete-1__/graphics/entity/electromagnetic-radar/electromagnetic-radar.png",
           priority = "low",
           width = 250,
           height = 350,
@@ -53,7 +53,7 @@ local item_tints = require("__base__.prototypes.item-tints")
           scale = 0.5
         },
         {
-          filename = "__electromagnetic-radar__/graphics/entity/electromagnetic-radar/electromagnetic-radar-shadow.png",
+          filename = "__Foundry-Autocomplete-1__/graphics/entity/electromagnetic-radar/electromagnetic-radar-shadow.png",
           priority = "low",
           width = 320,
           height = 186,
@@ -79,7 +79,7 @@ local item_tints = require("__base__.prototypes.item-tints")
     {
       pictures =
       {
-        filename = "__electromagnetic-radar__/graphics/entity/electromagnetic-radar/electromagnetic-radar-reflection.png",
+        filename = "__Foundry-Autocomplete-1__/graphics/entity/electromagnetic-radar/electromagnetic-radar-reflection.png",
         priority = "extra-high",
         width = 218,
         height = 213,
@@ -100,7 +100,7 @@ local item_tints = require("__base__.prototypes.item-tints")
     name = "electromagnetic-radar",
     localised_name = {"entity-name.electromagnetic-radar"},
     localised_description = {"entity-description.electromagnetic-radar"},
-    icon = "__electromagnetic-radar__/graphics/icons/electromagnetic-radar.png",
+    icon = "__Foundry-Autocomplete-1__/graphics/icons/electromagnetic-radar.png",
     subgroup = "defensive-structure",
     order = "d[radar]-a[radar]-b",
     inventory_move_sound = item_sounds.metal_large_inventory_move,
@@ -129,7 +129,7 @@ local item_tints = require("__base__.prototypes.item-tints")
     name = "electromagnetic-radar",
     localised_name = {"entity-name.electromagnetic-radar"},
     localised_description = {"entity-description.electromagnetic-radar"},
-    icon = "__electromagnetic-radar__/graphics/technology/electromagnetic-radar.png",
+    icon = "__Foundry-Autocomplete-1__/graphics/technology/electromagnetic-radar.png",
     icon_size = 256,
     effects =
     {

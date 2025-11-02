@@ -1,0 +1,6 @@
+require("tea-mod/prototypes/technology")
+require("tea-mod/prototypes/agriculture")
+require("tea-mod/prototypes/entities")
+require("tea-mod/prototypes/recipe-categories")
+require("tea-mod/prototypes/recipes")
+require("tea-mod/prototypes/items")

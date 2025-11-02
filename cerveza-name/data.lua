@@ -4,9 +4,8 @@ data:extend{
 	type="capsule",
 	name="cold-one",
     subgroup="capsule",
-    icon = "__cerveza-name__/graphics/cerveza.png",
+    icon = "__Foundry-Autocomplete-1__/graphics/cerveza.png",
     color_hint = { text = "B" },
-	subgroup="raw-resource",
 	order = "i[raw-fish]",
 	capsule_action =
     {
@@ -36,7 +35,7 @@ data:extend{
                 },
                 {
                   type = "play-sound",
-              sound = "__cerveza-name__/sound/burp.ogg"
+              sound = "__Foundry-Autocomplete-1__/sound/burp.ogg"
                 },
                 {
                 type = "create-sticker",

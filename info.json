@@ -1,10 +1,10 @@
 {
-  "name": "_Template",
+  "name": "Foundry-Autocomplete-1",
   "author": "thesixthroc",
-  "version": "1.0.0",
-  "title": "Template",
-  "description": "",
+  "version": "1.1.1",
+  "title": "Foundry Autocomplete 1",
+  "description": "Compilation mod containing cerveza-name, electromagnetic-radar, knaT, tea-mod, Plantorio and Horizontal Space Platforms",
   "contact": "Discord: thesixthroc",
   "factorio_version": "2.0",
-  "dependencies": ["base >= 2.0.0"]
+  "dependencies": ["base >= 2.0.28", "space-age", "quality"]
 }

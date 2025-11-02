@@ -1,0 +1,15 @@
+{
+    "name": "Plantorio",
+    "version": "1.0.0",
+    "title": "Plantorio",
+    "author": "Powerscooter, 2025",
+    "factorio_version": "2.0",
+    "dependencies": [
+    "base >= 2.0",
+    "? space-age >= 1.0"
+
+],
+
+    "space_travel_required": false,
+    "description": "Want an assembler? Plant it and wait! Saplings that can be fed nutrients and grow into assemblers!"
+  }

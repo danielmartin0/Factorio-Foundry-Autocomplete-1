@@ -4,11 +4,11 @@ local knat_recipe = util.table.deepcopy(data.raw['recipe']['tank'])
 local knat_technology = util.table.deepcopy(data.raw['technology']['tank'])
 
 knat_item.name = 'knat'
-knat_item.icon = '__knaT__/graphics/knat-icon.png'
+knat_item.icon = '__Foundry-Autocomplete-1__/graphics/knat-icon.png'
 knat_item.place_result = 'knat'
 
 knat_technology.name = 'knat'
-knat_technology.icon = '__knaT__/graphics/knat-technology-icon.png'
+knat_technology.icon = '__Foundry-Autocomplete-1__/graphics/knat-technology-icon.png'
 knat_technology.effects[1].recipe = 'knat'
 knat_technology.prerequisites = { "explosives", "military-3", "automobilism" }
 
@@ -22,7 +22,7 @@ knat_recipe.ingredients = {
 knat_recipe.results = { { type = 'item', name = 'knat', amount = 1 } }
 
 knat_entity.name = 'knat'
-knat_entity.icon = '__knaT__/graphics/knat-icon.png'
+knat_entity.icon = '__Foundry-Autocomplete-1__/graphics/knat-icon.png'
 knat_entity.minable.result = 'knat'
 knat_entity.resistances = {
     {
@@ -77,22 +77,22 @@ knat_entity.animation.layers[1].stripes = {
 }
 knat_entity.animation.layers[2].stripes = util.multiplystripes(2, {
     {
-        filename = "__knaT__/graphics/knat-base-mask-recropped-1.png",
+        filename = "__Foundry-Autocomplete-1__/graphics/knat-base-mask-recropped-1.png",
         width_in_frames = 1,
         height_in_frames = 16
     },
     {
-        filename = "__knaT__/graphics/knat-base-mask-recropped-2.png",
+        filename = "__Foundry-Autocomplete-1__/graphics/knat-base-mask-recropped-2.png",
         width_in_frames = 1,
         height_in_frames = 16
     },
     {
-        filename = "__knaT__/graphics/knat-base-mask-recropped-3.png",
+        filename = "__Foundry-Autocomplete-1__/graphics/knat-base-mask-recropped-3.png",
         width_in_frames = 1,
         height_in_frames = 16
     },
     {
-        filename = "__knaT__/graphics/knat-base-mask-recropped-4.png",
+        filename = "__Foundry-Autocomplete-1__/graphics/knat-base-mask-recropped-4.png",
         width_in_frames = 1,
         height_in_frames = 16
     }
