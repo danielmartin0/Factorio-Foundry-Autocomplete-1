@@ -1,0 +1,13 @@
+{
+    "name": "cerveza-name",
+    "version": "0.0.1",
+    "title": "poison potion",
+    "author": "AnthonyDPS",
+    "contact": "",
+    "homepage": "",
+    "dependencies": [
+        "base >= 2.0.0"
+    ],
+    "description": "For ToS reasons, I must describe this item as a poison potion",
+    "factorio_version": "2.0"
+}

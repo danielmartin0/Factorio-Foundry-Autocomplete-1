@@ -1,0 +1,10 @@
+{
+  "name": "_Template",
+  "author": "thesixthroc",
+  "version": "1.0.0",
+  "title": "Template",
+  "description": "",
+  "contact": "Discord: thesixthroc",
+  "factorio_version": "2.0",
+  "dependencies": ["base >= 2.0.0"]
+}
